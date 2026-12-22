@@ -56,7 +56,6 @@ My projects span software development, algorithms, digital systems and data anal
 | Project | Focus |
 | :--- | :--- |
 | [Graphics Coprocessor — Earlier Project](https://github.com/FelipeUefs/Coprocessador-Grafico) | Verilog · Digital systems |
-| [Pokédex](https://github.com/FelipeUefs/POKEDEX) | C++ · Programming |
 | [Battle Simulator](https://github.com/FelipeUefs/Simulador-de-Batalhas-LOL) | Python · Simulation |
 | [Tetris](https://github.com/FelipeUefs/TETRIS) | Python · Game development |
 | [Ranking](https://github.com/FelipeUefs/RANKING-) | Python · Algorithms |
