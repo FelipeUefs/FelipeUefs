@@ -20,7 +20,7 @@ Sou graduando em Engenharia de Computação pela **Universidade Estadual de Feir
 
 Meus projetos abrangem desenvolvimento de software, algoritmos, sistemas digitais e análise de dados. Também participo de uma iniciação científica na área de bioinformática.
 
-**Áreas de interesse:** Desenvolvimento back-end, engenharia de software, hardware e sistemas digitais, ciência de dados, inteligência artificial, cibersegurança e bioinformática.
+**Áreas de interesse:** Desenvolvimento back-end, engenharia de software, hardware e sistemas digitais, inteligência artificial, cibersegurança e bioinformática.
 
 ## Tecnologias e ferramentas
 
