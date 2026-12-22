@@ -48,19 +48,18 @@ Meus projetos abrangem desenvolvimento de software, algoritmos, sistemas digitai
 | [**BR324 Dead End — Coprocessador Gráfico**](https://github.com/FelipeUefs/Coprocessador_Grafico_Completo) | Projeto de PBL de Sistemas Digitais que integra um coprocessador gráfico à aplicação de um jogo. | Verilog · FPGA · Integração hardware/software |
 | [**Bicho Quest**](https://github.com/FelipeUefs/Bicho-Quest-) | Projeto de desenvolvimento de software em Java. | Java · Desenvolvimento de software |
 | [**Análise de Incêndios Florestais**](https://github.com/FelipeUefs/Analise-de-Incendios-Florestais) | Análise de dados relacionados a incêndios florestais utilizando R. | R · Análise de dados |
-| [**Estruturas de Dados em C**](https://github.com/FelipeUefs/ESTUDO-DE-ESTRUTURA-DE-DADOS-EM-C) | Repositório dedicado ao estudo de estruturas de dados e fundamentos de programação em C. | C · Estruturas de dados · Algoritmos |
+| [AskMe Quiz](https://github.com/FelipeUefs/ASKME---QUIZ) | O AskMe é um jogo de perguntas e respostas desenvolvido em Python, o projeto busca unir diversão e aprendizado | Python · Desenvolvimento de software |
 | [**Circuitos Digitais**](https://github.com/FelipeUefs/Circuitos-Digitais) | Projeto de lógica digital com implementação de um conversor binário para display de sete segmentos em FPGA. | Verilog · FPGA · Quartus II |
 
 ## Outros projetos
 
 | Projeto | Área e tecnologias |
 | :--- | :--- |
-| [Coprocessador Gráfico — Projeto anterior](https://github.com/FelipeUefs/Coprocessador-Grafico) | Verilog · Sistemas digitais |
 | [Pokédex](https://github.com/FelipeUefs/POKEDEX) | C++ · Programação |
 | [Simulador de Batalhas](https://github.com/FelipeUefs/Simulador-de-Batalhas-LOL) | Python · Simulação |
 | [Tetris](https://github.com/FelipeUefs/TETRIS) | Python · Desenvolvimento de jogos |
 | [Ranking](https://github.com/FelipeUefs/RANKING-) | Python · Algoritmos |
-| [AskMe Quiz](https://github.com/FelipeUefs/ASKME---QUIZ) | Python · Desenvolvimento de software |
+
 
 [Explore todos os repositórios →](https://github.com/FelipeUefs?tab=repositories)
 
