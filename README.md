@@ -73,10 +73,6 @@ My projects span software development, algorithms, digital systems and data anal
 
 [View profile and contribution history](https://github.com/FelipeUefs)
 
-</div>
-
-[View profile and contribution history](https://github.com/FelipeUefs)
-
 ## Academic background
 
 **Universidade Estadual de Feira de Santana (UEFS)** — Feira de Santana, Bahia, Brazil  
