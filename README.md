@@ -66,9 +66,12 @@ My projects span software development, algorithms, digital systems and data anal
 
 <div align="center">
 
-[![GitHub statistics](https://github-readme-stats.vercel.app/api?username=FelipeUefs&show_icons=true&hide_border=true&theme=github_dark)](https://github.com/FelipeUefs)
+![GitHub statistics](./profile/stats.svg)
+![Most used languages](./profile/top-langs.svg)
 
-[![Most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=FelipeUefs&layout=compact&hide_border=true&theme=github_dark&langs_count=8&hide=html)](https://github.com/FelipeUefs?tab=repositories)
+</div>
+
+[View profile and contribution history](https://github.com/FelipeUefs)
 
 </div>
 
