@@ -48,18 +48,17 @@ My projects span software development, algorithms, digital systems and data anal
 | [**BR324 Dead End — Graphics Coprocessor**](https://github.com/FelipeUefs/Coprocessador_Grafico_Completo) | Digital Systems PBL project integrating a graphics coprocessor with a game application. | Verilog · FPGA · Hardware/software integration |
 | [**Bicho Quest**](https://github.com/FelipeUefs/Bicho-Quest-) | Java software project. | Java · Software development |
 | [**Forest Fire Analysis**](https://github.com/FelipeUefs/Analise-de-Incendios-Florestais) | Analysis of data related to forest fires using R. | R · Data analysis |
-| [**Data Structures in C**](https://github.com/FelipeUefs/ESTUDO-DE-ESTRUTURA-DE-DADOS-EM-C) | Study repository dedicated to data structures and programming fundamentals in C. | C · Data structures · Algorithms |
+| [AskMe Quiz](https://github.com/FelipeUefs/ASKME---QUIZ) | AskMe is a trivia/quiz game developed in Python; the project aims to combine fun with learning. | Python · Software Development |
 | [**Digital Circuits**](https://github.com/FelipeUefs/Circuitos-Digitais) | Digital logic project implementing a binary-to-seven-segment display converter on an FPGA. | Verilog · FPGA · Quartus II |
 
-## More projects
+## Other Projects
 
-| Project | Focus |
+| Project | Field and Technologies |
 | :--- | :--- |
-| [Graphics Coprocessor — Earlier Project](https://github.com/FelipeUefs/Coprocessador-Grafico) | Verilog · Digital systems |
+| [Pokédex](https://github.com/FelipeUefs/POKEDEX) | C++ · Programming |
 | [Battle Simulator](https://github.com/FelipeUefs/Simulador-de-Batalhas-LOL) | Python · Simulation |
-| [Tetris](https://github.com/FelipeUefs/TETRIS) | Python · Game development |
+| [Tetris](https://github.com/FelipeUefs/TETRIS) | Python · Game Development |
 | [Ranking](https://github.com/FelipeUefs/RANKING-) | Python · Algorithms |
-| [AskMe Quiz](https://github.com/FelipeUefs/ASKME---QUIZ) | Python · Software development |
 
 [Explore all repositories →](https://github.com/FelipeUefs?tab=repositories)
 
